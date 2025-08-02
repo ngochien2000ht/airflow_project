@@ -1,0 +1,33 @@
+# PostgreSQL Connections
+postgres_connections:
+  - conn_id: pg_standardized
+    conn_type: postgres
+    description: Hotsea Standardized DB
+    host: ${DB_HOST}
+    schema: ${DB_DATABASE_HS}
+    login: ${DB_USER}
+    password: ${DB_PASSWORD}
+    port: 5432
+    extra: 
+      sslmode: prefer
+
+  - conn_id: pg_bluesky_release
+    conn_type: postgres
+    description: Bluesky Release DB
+    host: ${DB_HOST}
+    schema: ${DB_DATABASE_BS}
+    login: ${DB_USER}
+    password: ${DB_PASSWORD}
+    port: 5432
+    extra: 
+      sslmode: prefer
+
+# SFTP Connections
+# sftp_connections:
+#   - conn_id: sftp_hotsea
+#     conn_type: sftp
+#     description: SSH to server
+#     host: ${SFTP_HOST}
+#     login: ${SFTP_USER}
+#     password: ${SFTP_PASSWORD}
+#     port: 22

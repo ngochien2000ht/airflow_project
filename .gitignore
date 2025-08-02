@@ -1,0 +1,41 @@
+node_modules/
+logs/
+pgadmin/
+airflow.cfg
+config.yml
+templates/
+sql/
+
+# Python files
+*.pyc
+__pycache__/
+
+# Build output
+build/
+dist/
+*.egg-info/
+
+# Test files
+*.log
+*.xlsx
+*.csv
+.coverage
+.nox
+
+# Virtual environments
+.venv/
+env/
+
+# Documentation
+docs/_build/
+
+# IDE-specific files
+*.vscode/
+
+# Local configurations
+sql/scripts_test/
+.env
+.scrapy/
+output/
+.localsettings.py
+*.pid
